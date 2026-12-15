@@ -10,7 +10,6 @@ I tested it in the field at Winona State University on August 4–7, 2026. The f
 - The cross spectrum of that capture sits about 3.3 times above a noise floor made by shifting one antenna's data by one second.
 - This shows the two receivers are locked together and correctly aligned. It does not yet show that the shared signal came from the sky.
 
-![Cross spectrum](figures/cross_spectrum.png)
 
 ## Hardware
 
